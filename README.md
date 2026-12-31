@@ -1,6 +1,5 @@
 # Data_Analysis_Mini_Projects
 # Pandas & Seaborn Practice
-
 A Python practice notebook exploring data analysis and visualization using **Pandas, Matplotlib, and Seaborn**.
 
 ### Topics Covered
